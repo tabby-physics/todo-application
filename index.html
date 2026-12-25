@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and achieve your goals!</p>
+    </header>
+
+    <section class="task-form">
+        <h2>Add a New Task</h2>
+
+        <form>
+            <input type="text" placeholder="Enter task title">
+
+            <input type="date">
+
+            <select>
+                <option>Select Priority</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+
+            <button type="button">Add Task</button>
+        </form>
+    </section>
+
+    <section class="task-section">
+
+        <h2>My Tasks</h2>
+
+        <div class="filters">
+            <button type="button">All</button>
+            <button type="button">Active</button>
+            <button type="button">Completed</button>
+        </div>
+
+        <div class="task-list">
+
+            <div class="task">
+                <input type="checkbox" checked>
+                <span class="completed">Review lecture notes</span>
+                <span class="priority medium">Medium</span>
+                <span>25 Dec 2026</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span>Complete project report</span>
+                <span class="priority high">High</span>
+                <span>26 Dec 2026</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span>Prepare presentation</span>
+                <span class="priority medium">Medium</span>
+                <span>27 Dec 2026</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span>Organize study materials</span>
+                <span class="priority low">Low</span>
+                <span>28 Dec 2026</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span>Send assignment email</span>
+                <span class="priority high">High</span>
+                <span>29 Dec 2026</span>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
